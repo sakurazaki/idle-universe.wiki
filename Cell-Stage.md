@@ -21,7 +21,7 @@ Currently these are available:
 * Vaporized
 * Dissolved
 
-# Multicell Evoltuion
+# Multicell Evolution
 
 During this stage your objective is to start discovering the world around you while you multiply and improve yourself.
 New resources are available:
